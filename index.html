@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gurbani in Russian</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Читайте и слушайте сикхские молитвы (Гурбани) на русском языке. Джап Джи Сахиб, Рехрас Сахиб, Сухмани Сахиб и другие с переводом и транскрипцией.">
+    <meta name="keywords" content="Gurbani in Russian, Сикхские молитвы, Гурбани на русском, Джап Джи Сахиб, Рехрас Сахиб, Сухмани Сахиб, Sikhism in Russian">
+    <meta name="author" content="Prof. Kuldip Singh Dhingra">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://emailegelin-cyber.github.io/">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://emailegelin-cyber.github.io/">
+    <meta property="og:title" content="Gurbani in Russian">
+    <meta property="og:description" content="Читайте и слушайте сикхские молитвы (Гурбани) на русском языке. Полный перевод и транскрипция.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://emailegelin-cyber.github.io/">
+    <meta property="twitter:title" content="Gurbani in Russian">
+    <meta property="twitter:description" content="Читайте и слушайте сикхские молитвы (Гурбани) на русском языке. Полный перевод и транскрипция.">
+
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+
+<body>
+    <header class="top-section">
+        <div class="logo" data-content="logoIcon">ੴ</div>
+    </header>
+
+    <section class="black-banner">
+        <h2 data-content="topSectionTitle1">Sikh Prayers</h2>
+        <h2 data-content="topSectionTitle2">in Russian</h2>
+        <h2 data-content="topSectionSubtitle" style="font-size: 16px; font-weight: normal; margin-top: 10px;">Перевод и
+            транскрипция: Проф. Кульдип Сингх Дхингра</h2>
+    </section>
+
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span data-content="navLogoText"> Молитвы</span>
+        </div>
+        <div class="nav-buttons">
+            <button class="nav-btn active" onclick="showPrayer('tab00')">ТАБЛИЦА ПРОИЗНОШЕНИЯ</button>
+            <button class="nav-btn" onclick="showPrayer('tab01')">ДЖАП ДЖИ -СА́ХИБ</button>
+            <button class="nav-btn" onclick="showPrayer('tab02')">ДЖА́П СА́ХИБ</button>
+            <button class="nav-btn" onclick="showPrayer('tab03')">АНАНД СА́ХИБ</button>
+            <button class="nav-btn" onclick="showPrayer('tab04')">РЕХРА́С СА́ХИБ</button>
+            <button class="nav-btn" onclick="showPrayer('tab05')">ЧАОПА́И</button>
+            <button class="nav-btn" onclick="showPrayer('tab06')">СОХИЛА́</button>
+            <button class="nav-btn" onclick="showPrayer('tab07')">СУКХМАНИ СА́ХИБ</button>
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 4px;">
+                <button class="nav-btn video-btn" onclick="showPrayer('tab08')">аудио</button>
+                <span style="font-size: 10px; color: #9ca3af; letter-spacing: 0.5px;">СУКХМАНИ СА́ХИБ</span>
+            </div>
+            <button class="nav-btn" onclick="showPrayer('tab09')">ПОСЕТИТЕЛИ И НОВОСТИ</button>
+        </div>
+    </nav>
+
+
+    <div id="tab00" class="prayer-section active">
+        <div class="prayer-header">
+            <h2>ТАБЛИЦА ПРОИЗНОШЕНИЯ</h2>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>ТАБЛИЦА ПРОИЗНОШЕНИЯ</strong>
+                        <span>Полный текст на русском языке</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content" style="padding: 20px; overflow-x: auto; background: white; min-height: 800px;">
+                <style>
+                    .pronunciation-table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        font-family: 'Arial', sans-serif;
+                    }
+                    .pronunciation-table th, .pronunciation-table td {
+                        border: 1px solid #ddd;
+                        padding: 12px;
+                        text-align: left;
+                    }
+                    .pronunciation-table th {
+                        background-color: #f8f9fa;
+                        font-weight: bold;
+                        color: #333;
+                    }
+                    .pronunciation-table tr:nth-child(even) {
+                        background-color: #fdfdfd;
+                    }
+                    /* Styling the Symbol column background like the PDF */
+                    .pronunciation-table td:first-child {
+                        font-weight: bold;
+                        text-align: center;
+                    }
+                    .pronunciation-table tr.green-row td:first-child { background-color: #bbf7d0; }
+                    .pronunciation-table tr.yellow-row td:first-child { background-color: #fef08a; }
+                    
+                    .audio-btn {
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 6px;
+                        background-color: #e0f2fe;
+                        color: #0369a1;
+                        padding: 6px 12px;
+                        border-radius: 20px;
+                        text-decoration: none;
+                        font-size: 14px;
+                        font-weight: 500;
+                        transition: background-color 0.2s;
+                        cursor: pointer;
+                        border: none;
+                        margin-top: 4px;
+                    }
+                    .audio-btn:hover {
+                        background-color: #bae6fd;
+                    }
+                    .audio-btn::before {
+                        content: '▶';
+                        font-size: 12px;
+                    }
+                </style>
+                <table class="pronunciation-table">
+                    <thead>
+                        <tr>
+                            <th>Символ</th>
+                            <th>Пенджабский эквивалент</th>
+                            <th>Произношение</th>
+                            <th>Пример</th>
+                            <th>ПРОИЗНОШЕНИЕ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="green-row"><td>a</td><td>ਅ</td><td>как краткое русское «a»</td><td>ананас</td><td></td></tr>
+                        <tr class="green-row"><td>а́</td><td>ਆ</td><td>как длинное русское «a»</td><td>ананас</td><td></td></tr>
+                        <tr class="green-row"><td>б</td><td>ਬ</td><td>как русское «б»</td><td>банан</td><td></td></tr>
+                        <tr class="yellow-row"><td>бх</td><td>ਭ</td><td></td><td></td><td>бх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_bh.mp3')">произношение</button></td></tr>
+                        <tr class="green-row"><td>в</td><td>ਵ</td><td>как русское «в»</td><td>вас</td><td></td></tr>
+                        <tr class="green-row"><td>г</td><td>ਗ</td><td>как русское «г»</td><td>газ</td><td></td></tr>
+                        <tr class="yellow-row"><td>гх</td><td>ਘ</td><td></td><td></td><td>Гх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_gh.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>д</td><td>ਦ</td><td>как русское «д»</td><td>да</td><td></td></tr>
+                        <tr class="yellow-row"><td>дх</td><td>ਧ</td><td></td><td></td><td>дх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_dh.mp3')">произношение </button></td></tr>
+                        <tr class="yellow-row"><td>дж</td><td>ਜ</td><td></td><td></td><td>дж<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_j.mp3')">произношение </button></td></tr>
+                        <tr class="yellow-row"><td>джх</td><td>ਝ</td><td></td><td></td><td>джх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_jh.mp3')">произношение </button></td></tr>
+                        <tr class="yellow-row"><td>Д</td><td>ਡ</td><td></td><td></td><td>Д<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_d_retro.mp3')">произношение ड</button></td></tr>
+                        <tr class="yellow-row"><td>Дх</td><td>ਢ</td><td></td><td></td><td>Дх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_dh_retro.mp3')">произношение ढ</button></td></tr>
+                        <tr class="green-row"><td>и</td><td>ਇ</td><td>как краткое русское «и»</td><td>Иван</td><td></td></tr>
+                        <tr class="green-row"><td>и́</td><td>ਈ</td><td>как длинное русское «и»</td><td>Ира</td><td></td></tr>
+                        <tr class="green-row"><td>к</td><td>ਕ</td><td>как</td><td></td><td></td></tr>
+                        <tr class="yellow-row"><td>кх</td><td>ਖ</td><td></td><td></td><td>кх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_kh.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>л</td><td>ਲ</td><td>как русское «л»</td><td>лампа</td><td></td></tr>
+                        <tr class="green-row"><td>м</td><td>ਮ</td><td>как русское «м»</td><td>мама</td><td></td></tr>
+                        <tr class="green-row"><td>н</td><td>ਨ</td><td>как русское «н»</td><td>надо</td><td></td></tr>
+                        <tr class="yellow-row"><td>Н</td><td>ਣ</td><td></td><td></td><td>Н<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_n_retro.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>о</td><td>ਓ</td><td>как русское «о» в слове «дно»</td><td>окно</td><td></td></tr>
+                        <tr class="green-row"><td>п</td><td>ਪ</td><td>как русское «п»</td><td>папа</td><td></td></tr>
+                        <tr class="green-row"><td>р</td><td>ਰ</td><td>как русское «р»</td><td>работа</td><td></td></tr>
+                        <tr class="yellow-row"><td>Р</td><td>ੜ</td><td></td><td></td><td>Р<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_r_retro.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>с</td><td>ਸ</td><td>как русское «с»</td><td>семья</td><td></td></tr>
+                        <tr class="green-row"><td>т</td><td>ਤ</td><td>как русское «т»</td><td>тоже</td><td></td></tr>
+                        <tr class="yellow-row"><td>тх</td><td>ਥ</td><td></td><td></td><td>тх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_th.mp3')">произношение </button></td></tr>
+                        <tr class="yellow-row"><td>Т</td><td>ਟ</td><td></td><td></td><td>Т<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_t_retro.mp3')">произношение </button></td></tr>
+                        <tr class="yellow-row"><td>Тх</td><td>ਠ</td><td></td><td></td><td>Тх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_th_retro.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>у</td><td>ਉ</td><td>как краткое русское «у»</td><td>сундук</td><td></td></tr>
+                        <tr class="green-row"><td>у́</td><td>ਊ</td><td>как длинное русское «у»</td><td>сундук</td><td></td></tr>
+                        <tr class="green-row"><td>ф</td><td>ਫ</td><td>как русское «ф» (приблизительно)</td><td>фон</td><td></td></tr>
+                        <tr class="green-row"><td>х</td><td>ਹ</td><td>Как русское «х» (приблизительно)</td><td>запах</td><td>х<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_h.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>ч</td><td>ਚ</td><td>как русское «ч»</td><td>чай</td><td></td></tr>
+                        <tr class="yellow-row"><td>чх</td><td>ਛ</td><td></td><td></td><td>чх<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_chh.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>э</td><td>ਏ</td><td>Как русское «е» (приблизительно)</td><td>семь</td><td>э<br><button class="audio-btn" onclick="playAudio('AUDIO/audio_e.mp3')">произношение </button></td></tr>
+                        <tr class="green-row"><td>э́</td><td>ਐ</td><td>как длинное русское «э»</td><td>это</td><td></td></tr>
+                    </tbody>
+                </table>
+                
+                <script>
+                    let currentAudio = null;
+                    function playAudio(audioFile) {
+                        if (currentAudio) {
+                            currentAudio.pause();
+                            currentAudio.currentTime = 0;
+                        }
+                        const encodedUrl = encodeURI(audioFile);
+                        currentAudio = new Audio(encodedUrl);
+                        currentAudio.play().catch(e => {
+                            console.error("Error playing audio:", e);
+                            alert("Audio error: " + e.message + "\nMake sure you uploaded all .mp3 files in the Audio folder to the live server.");
+                        });
+                    }
+                </script>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab01" class="prayer-section">
+        <div class="prayer-header">
+            <h2>ДЖАП ДЖИ -СА́ХИБ</h2>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>ДЖАП ДЖИ -СА́ХИБ</strong>
+                        <span>Полный текст на русском языке</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content">
+                <iframe id="iframe_tab01" src="01 -Japji Sahib ਜਪੁ ਜੀ ਸਾਹਿਬ - ਰੂਸੀ ਲਿਪੀ_Final.pdf" width="100%"
+                    height="100vh" style="border: none; background: white; min-height: 800px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab02" class="prayer-section">
+        <div class="prayer-header">
+            <h2>ДЖА́П СА́ХИБ</h2>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>ДЖА́П СА́ХИБ</strong>
+                        <span>Полный текст на русском языке</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content">
+                <iframe id="iframe_tab02" src="02 - Jaap Sahib ДЖА́П СА́ХИБ ਜਾਪ ਸਾਹਿਬ - ਰੂਸੀ ਲਿਪੀ _final.pdf"
+                    width="100%" height="100vh" style="border: none; background: white; min-height: 800px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab03" class="prayer-section">
+        <div class="prayer-header">
+            <h2>АНАНД СА́ХИБ</h2>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>АНАНД СА́ХИБ</strong>
+                        <span>Полный текст на русском языке</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content">
+                <iframe id="iframe_tab03"
+                    src="03 - Anand Sahib АНАНД  СА́ХИБ_ਅਨੰਦ ਸਾਹਿਬ - ਰੂਸੀ ਲਿਪੀ_with translation 2_Final.pdf"
+                    width="100%" height="100vh" style="border: none; background: white; min-height: 800px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab04" class="prayer-section">
+        <div class="prayer-header">
+            <h2 data-content="rehrasTitle1">ਰਹਿਰਾਸ ਸਾਹਿਬ</h2>
+            <h3 data-content="rehrasTitle2">РЕХРАС САХИБ • REHRAS SAHIB</h3>
+            <p class="prayer-subtitle" data-content="rehrasSubtitle">Вечерняя молитва сикхов</p>
+            <div class="gold-separator"></div>
+        </div>
+
+        <div class="legend-box">
+            <div class="legend-item"><span class="dot black-dot"></span> <span data-content="legendBlackDot">Гурмукхи -
+                    Язык оригинала</span></div>
+            <div class="legend-item"><span class="dot red-dot"></span> <span data-content="legendRedDot">Русская
+                    транскрипция</span></div>
+            <div class="legend-item"><span class="dot blue-dot"></span> <span data-content="legendBlueDot">Русский
+                    перевод</span></div>
+        </div>
+
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong data-content="readerTitleStrong">Рехрас Сахиб</strong>
+                        <span data-content="readerTitleSpan">Полный текст на русском языке</span>
+                    </div>
+                </div>
+                <div class="reader-controls">
+                    <button class="reader-btn" data-content="readerBtnPrev">◄ Назад</button>
+                    <span class="page-info"><span data-content="readerPageText">Страница</span> <b>1</b> <span
+                            data-content="readerOfText">из 59</span></span>
+                    <button class="reader-btn" data-content="readerBtnNext">Вперед ►</button>
+                </div>
+                <div class="reader-goto">
+                    <span data-content="readerGotoText">Перейти:</span>
+                    <input type="number" value="1" min="1" max="59" class="goto-input">
+                    <button class="goto-btn" data-content="readerBtnGo">Go</button>
+                </div>
+            </div>
+            <div class="reader-content">
+                <iframe id="docIframe" src="04 - Rehras Sahib_Russian_final.pdf" width="100%" height="100vh"
+                    style="border: none; background: white; min-height: 800px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab05" class="prayer-section">
+        <div class="prayer-header">
+            <h2>ЧАОПА́И</h2>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>ЧАОПА́И</strong>
+                        <span>Полный текст на русском языке</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content">
+                <iframe id="iframe_tab05" src="05 - Chaupai ਚੌਪਈ - ਰੂਸੀ ਵਿੱਚ ਅਰਥ ਸਹਿਤ-Final.pdf" width="100%"
+                    height="100vh" style="border: none; background: white; min-height: 800px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab06" class="prayer-section">
+        <div class="prayer-header">
+            <h2>СОХИЛА́</h2>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>СОХИЛА́</strong>
+                        <span>Полный текст на русском языке</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content">
+                <iframe id="iframe_tab06" src="06 - Sohila ਸੋਹਿਲਾ - ਰੂਸੀ ਲਿਪੀ_with translation_Final.pdf" width="100%"
+                    height="100vh" style="border: none; background: white; min-height: 800px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab07" class="prayer-section">
+        <div class="prayer-header">
+            <h2 data-content="sukhmaniTitle1">ਸੁਖਮਨੀ ਸਾਹਿਬ</h2>
+            <h3 data-content="sukhmaniTitle2">СУХМАНИ САХИБ • SUKHMANI SAHIB</h3>
+            <p class="prayer-subtitle" data-content="rehrasSubtitle">Вечерняя молитва сикхов</p>
+            <div class="gold-separator"></div>
+        </div>
+
+
+        <div class="legend-box">
+            <div class="legend-item"><span class="dot black-dot"></span> <span data-content="legendBlackDot">Гурмукхи -
+                    Язык оригинала</span></div>
+            <div class="legend-item"><span class="dot red-dot"></span> <span data-content="legendRedDot">Русская
+                    транскрипция</span></div>
+            <div class="legend-item"><span class="dot blue-dot"></span> <span data-content="legendBlueDot">Русский
+                    перевод</span></div>
+        </div>
+
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong data-content="readerTitleSukhmaniStrong">Сухмани Сахиб</strong>
+                        <span data-content="readerTitleSpan">Полный текст на русском языке</span>
+                    </div>
+                </div>
+                <div class="reader-controls">
+                    <button class="reader-btn" data-content="readerBtnPrev">◄ Назад</button>
+                    <span class="page-info"><span data-content="readerPageText">Страница</span> <b>1</b></span>
+                    <button class="reader-btn" data-content="readerBtnNext">Вперед ►</button>
+                </div>
+                <div class="reader-goto">
+                    <span data-content="readerGotoText">Перейти:</span>
+                    <input type="number" value="1" min="1" class="goto-input">
+                    <button class="goto-btn" data-content="readerBtnGo">Go</button>
+                </div>
+            </div>
+            <div class="reader-content">
+                <iframe id="sukhmaniDocIframe" src="07 - Sukhmani Sahib_Russian_Final.pdf" width="100%" height="100vh"
+                    style="border: none; background: white; min-height: 800px;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div id="tab08" class="prayer-section video-section">
+        <div class="video-header">
+            <h2><span data-content="videoHeaderTitleStart">Молитвы в </span><span data-content="videoHeaderTitleGold"
+                    style="color: #d1b054;">Видео</span></h2>
+            <p data-content="videoHeaderSubtitle">Слушайте и смотрите исполнение священных молитв</p>
+        </div>
+
+        <div class="video-container-wrapper">
+
+
+            <div class="video-wrapper">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 70px; background: #000; z-index: 10; pointer-events: none;"></div>
+                <iframe src="https://www.youtube.com/embed/H1GD5WSOa64" title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen data-attr-content="youtubeVideoUrl"
+                    data-attr-name="src"></iframe>
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+    <section id="tab09" class="prayer-section community-section" aria-labelledby="community-title">
+        <div class="prayer-header">
+            <h2 id="community-title">ПОСЕТИТЕЛИ И НОВОСТИ</h2>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="community-grid">
+            <article class="community-card visitor-card">
+                <span class="community-icon" aria-hidden="true">◉</span>
+                <p class="community-eyebrow">Наше сообщество</p>
+                <div class="counterapi visitor-counter" ns="gurbaniinrussian.com" action="view" key="homepage" label="посещений" unique="true" noCss="true" aria-live="polite"></div>
+                <p>посещений сайта</p>
+                <span class="community-note">Общий счётчик посещений</span>
+            </article>
+            <article class="community-card subscribe-card">
+                <span class="community-icon" aria-hidden="true">✉</span>
+                <p class="community-eyebrow">Будьте в курсе</p>
+                <h3>Получайте новости</h3>
+                <p>Оставьте электронную почту, если хотите получать новости о новых молитвах и материалах.</p>
+                <form id="subscribe-form" class="subscribe-form">
+                    <label for="subscriber-email">Электронная почта</label>
+                    <div class="subscribe-controls">
+                        <input id="subscriber-email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="name@example.com" required>
+                        <button type="submit" class="subscribe-button">Подписаться</button>
+                    </div>
+                    <label class="honeypot" aria-hidden="true">Не заполняйте это поле<input name="website" tabindex="-1" autocomplete="off"></label>
+                    <small>После отправки владелец сайта получит ваш адрес и сможет присылать новости по электронной почте.</small>
+                </form>
+            </article>
+        </div>
+    </section>
+
+    <div id="subscribe-dialog" class="subscribe-dialog" role="dialog" aria-modal="true" aria-labelledby="subscribe-dialog-title" hidden>
+        <div class="subscribe-dialog-card">
+            <button type="button" class="subscribe-dialog-close" aria-label="Закрыть">×</button>
+            <span class="community-icon" aria-hidden="true">✉</span>
+            <h2 id="subscribe-dialog-title">Спасибо!</h2>
+            <p id="subscribe-dialog-message">Ваш адрес сохранён.</p>
+            <button type="button" class="subscribe-button subscribe-dialog-ok">Понятно</button>
+        </div>
+    </div>
+    <footer class="site-footer">
+
+        <p class="copyright" data-content="footerLine3">© 2025. Все права защищены.</p>
+    </footer>
+
+    <button id="scrollToTopBtn" class="scroll-to-top" onclick="scrollToTop()">↑</button>
+
+    <script>
+        // Prevent caching of content.js so admin changes show instantly
+        document.write('<script src="content.js?v=' + new Date().getTime() + '"><\/script>');
+    </script>
+    <script async src="https://counterapi.com/c.js?ns=gurbaniinrussian.com"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
