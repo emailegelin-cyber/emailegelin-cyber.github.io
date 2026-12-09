@@ -57,7 +57,9 @@
                 <button class="nav-btn video-btn" onclick="showPrayer('tab08')">аудио</button>
                 <span style="font-size: 10px; color: #9ca3af; letter-spacing: 0.5px;">СУКХМАНИ СА́ХИБ</span>
             </div>
-            <button class="nav-btn" onclick="showPrayer('tab09')">ПОСЕТИТЕЛИ И НОВОСТИ</button>
+            <button class="nav-btn" onclick="showPrayer('tab09')">ПАУРИ (АСА ДИ ВАР)</button>
+            <button class="nav-btn" onclick="showPrayer('tab10')">СЛОК МАХАЛА 9</button>
+            <button class="nav-btn" onclick="showPrayer('tab11')">ПОСЕТИТЕЛИ И НОВОСТИ</button>
         </div>
     </nav>
 
@@ -424,8 +426,51 @@
 
 
     </div>
+    <div id="tab09" class="prayer-section">
+        <div class="prayer-header">
+            <h2>ПАУРИ (ИЗ АСА ДИ ВАР)</h2>
+            <h3>Pauri (from Asa Di Var)</h3>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>Pauri (from Asa Di Var)</strong>
+                        <span>Баллады типа Паури (из Аса ди вар)</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content" style="padding: 0;">
+                <iframe src="Pauri_from_Asa_Di_Var.pdf" title="Pauri (from Asa Di Var)" style="width:100%; height:900px; border:0;" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
 
-    <section id="tab09" class="prayer-section community-section" aria-labelledby="community-title">
+    <div id="tab10" class="prayer-section">
+        <div class="prayer-header">
+            <h2>СЛОК МАХАЛА 9</h2>
+            <h3>Salok Mahala 9 — ਸਲੋਕ ਮਹਲਾ ੯</h3>
+            <div class="gold-separator"></div>
+        </div>
+        <div class="reader-container">
+            <div class="reader-toolbar">
+                <div class="reader-title">
+                    <span class="reader-icon">📝</span>
+                    <div>
+                        <strong>Salok Mahala 9</strong>
+                        <span>Слок Махала 9</span>
+                    </div>
+                </div>
+            </div>
+            <div class="reader-content" style="padding: 0;">
+                <iframe src="Salok%20mahala%209%20_%20%E0%A8%B8%E0%A8%B2%E0%A9%8B%E0%A8%95%20%E0%A8%AE%E0%A8%B9%E0%A8%BF%E0%A8%B2%E0%A8%BE%209_Final_3.pdf" title="Слок Махала 9" style="width:100%; height:900px; border:0;" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <section id="tab11" class="prayer-section community-section" aria-labelledby="community-title">
         <div class="prayer-header">
             <h2 id="community-title">ПОСЕТИТЕЛИ И НОВОСТИ</h2>
             <div class="gold-separator"></div>
@@ -465,6 +510,7 @@
             <button type="button" class="subscribe-button subscribe-dialog-ok">Понятно</button>
         </div>
     </div>
+
     <footer class="site-footer">
 
         <p class="copyright" data-content="footerLine3">© 2025. Все права защищены.</p>
@@ -473,7 +519,7 @@
     <button id="scrollToTopBtn" class="scroll-to-top" onclick="scrollToTop()">↑</button>
 
     <script>
-        // Prevent caching of content.js so admin changes show instantly
+        // Load site content without stale browser caching
         document.write('<script src="content.js?v=' + new Date().getTime() + '"><\/script>');
     </script>
     <script async src="https://counterapi.com/c.js?ns=gurbaniinrussian.com"></script>
