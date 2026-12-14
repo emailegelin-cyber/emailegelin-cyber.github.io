@@ -101,6 +101,15 @@ body {
     z-index: 1000;
 }
 
+.nav-groups {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    margin-left: 32px;
+}
+
 .nav-logo {
     color: #d1b054;
     font-family: Georgia, serif;
@@ -119,7 +128,11 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-    margin-left: 40px;
+    margin-left: 0;
+    justify-content: flex-end;
+}
+
+.nav-new-row {
     justify-content: flex-end;
 }
 
@@ -701,6 +714,21 @@ body {
 }
 
 @media (max-width: 700px) {
+    .prayer-header h2 {
+        overflow-wrap: anywhere;
+    }
+
+    .reader-toolbar,
+    .reader-controls {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .reader-title {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
     .navbar {
         align-items: stretch;
         flex-direction: column;
@@ -711,6 +739,11 @@ body {
         justify-content: flex-start;
         gap: 8px;
         margin: 12px 0 0;
+    }
+
+    .nav-groups {
+        margin-left: 0;
+        gap: 0;
     }
 
     .nav-btn {

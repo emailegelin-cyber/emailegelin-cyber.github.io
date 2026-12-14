@@ -44,7 +44,12 @@
         <div class="nav-logo">
             <span data-content="navLogoText"> Молитвы</span>
         </div>
-        <div class="nav-buttons">
+        <div class="nav-groups">
+        <div class="nav-buttons nav-new-row" aria-label="New prayer documents">
+            <button class="nav-btn" onclick="showPrayer('tab09')">ПАУРИ (АСА ДИ ВАР)</button>
+            <button class="nav-btn" onclick="showPrayer('tab10')">СЛОК МАХАЛА 9</button>
+        </div>
+        <div class="nav-buttons nav-main-row">
             <button class="nav-btn active" onclick="showPrayer('tab00')">ТАБЛИЦА ПРОИЗНОШЕНИЯ</button>
             <button class="nav-btn" onclick="showPrayer('tab01')">ДЖАП ДЖИ -СА́ХИБ</button>
             <button class="nav-btn" onclick="showPrayer('tab02')">ДЖА́П СА́ХИБ</button>
@@ -57,9 +62,8 @@
                 <button class="nav-btn video-btn" onclick="showPrayer('tab08')">аудио</button>
                 <span style="font-size: 10px; color: #9ca3af; letter-spacing: 0.5px;">СУКХМАНИ СА́ХИБ</span>
             </div>
-            <button class="nav-btn" onclick="showPrayer('tab09')">ПАУРИ (АСА ДИ ВАР)</button>
-            <button class="nav-btn" onclick="showPrayer('tab10')">СЛОК МАХАЛА 9</button>
             <button class="nav-btn" onclick="showPrayer('tab11')">ПОСЕТИТЕЛИ И НОВОСТИ</button>
+        </div>
         </div>
     </nav>
 
@@ -218,7 +222,7 @@
                 </div>
             </div>
             <div class="reader-content">
-                <iframe id="iframe_tab01" src="01 -Japji Sahib ਜਪੁ ਜੀ ਸਾਹਿਬ - ਰੂਸੀ ਲਿਪੀ_Final.pdf" width="100%"
+                <iframe id="iframe_tab01" src="Japji Sahib ਜਪੁ ਜੀ ਸਾਹਿਬ - ਰੂਸੀ ਲਿਪੀ_Final.pdf" width="100%"
                     height="100vh" style="border: none; background: white; min-height: 800px;"></iframe>
             </div>
         </div>
